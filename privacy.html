@@ -17,19 +17,20 @@ code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px}</s
 <body><main>
 <header><span class="mark" aria-hidden="true">É</span><h1>Étale: privacy policy</h1></header>
 <nav aria-label="Pages"><a href="./">About</a> <a href="privacy.html" aria-current="page">Privacy policy</a> <a href="terms.html">Terms</a></nav>
-<p class="muted">Last updated 8 December 2026.</p>
+<p class="muted">Last updated 23 December 2026.</p>
 <p>Étale is a personal library and reader. It has no server, no account of its own, no analytics and no advertising. This page explains what it reads, what it stores and what it sends.</p>
 <h2>Google user data</h2>
-<p>When you connect Google Drive, Étale asks Google for the permission called <code>drive.file</code>. It lets Étale use only:</p>
+<p>When you connect Google Drive, Étale asks Google for the permission called <code>drive</code> (see, edit and create your Google Drive files), so that it can find books you put into its folder yourself. Étale uses it only on the folders you add to Étale and the files inside them, and on files you choose in Google's file picker; it does not look at the rest of your Drive. You can switch Étale to the narrower permission <code>drive.file</code> in its settings; Étale then uses only:</p>
 <ul><li>files and folders you choose in Google's file picker, and</li><li>files and folders Étale creates in your Drive.</li></ul>
 <p>Étale uses this access to:</p>
 <ul>
-<li>list the files in the folder you chose and show them as your library;</li>
+<li>list the files in the folder you chose (and the folders inside it, such as <code>Books</code>) and show them as your library;</li>
 <li>read books when you open them, and read parts of them to show covers and to sort them into subjects;</li>
 <li>create the folders <code>Books</code> and <code>Notebooks</code> in that folder when you ask it to;</li>
 <li>save its index (<code>.etale/library.json</code>: reading positions, shelves, favourites, ebook highlights and notes) in that folder;</li>
+<li>save the notebooks you write (<code>notebook.json</code>, a drawing for each page, their earlier versions, the pictures, sounds and videos you add, and the words found in them) in <code>Notebooks</code>, and read them back when you open them;</li>
 <li>save highlights and drawings into a PDF you mark, keeping the original once in <code>.etale/originals</code>;</li>
-<li>save books you add (from Project Gutenberg, arXiv, a link or your device) into <code>Books</code>, and copy books you choose elsewhere in your Drive into <code>Books</code>.</li>
+<li>save books you add (from Project Gutenberg, arXiv, a book catalog, a link or your device) into <code>Books</code>, and copy books you choose elsewhere in your Drive into <code>Books</code>.</li>
 </ul>
 <p>Étale does not send your Google data, or anything about it, to the developer or to anyone else. It does not sell it, use it for advertising, or use it to train any model. Data moves only between your device and Google. Étale keeps your Google sign-in on your device (in the app's storage, or in your browser); you can remove it with "Sign out" in Étale's settings.</p>
 <p>Étale's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -38,12 +39,15 @@ code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px}</s
 <ul>
 <li><b>arXiv, Crossref, DataCite and Open Library</b>: an arXiv number, DOI or ISBN found in a book, to look up its title, authors and details (this can be turned off in Settings).</li>
 <li><b>Project Gutenberg and arXiv</b>: your search words, and the book or paper you choose to add.</li>
-<li><b>Wiktionary</b>: a word you choose to look up while reading.</li>
+<li><b>Book catalogs you open</b> in Add books → Catalogs (Standard Ebooks, Open Library and the Internet Archive, OpenAlex (open-access books), Wikisource, ManyBooks (with Project Gutenberg for its downloads), the Hindawi Foundation, audiobooks from LibriVox through the Internet Archive and from Littérature audio, and others, or a catalog address you add yourself): the lists you open, your search words, and the books you add. A user name and password you give a catalog is kept on your device and sent only to that catalog.</li>
+<li><b>Wiktionary</b>: a word you look up while reading, when Étale's own dictionary does not have it.</li>
+<li><b>Mozilla's model storage</b> (on Google Cloud Storage): when you press Download translator, the translation models are fetched from there. The text you translate is not sent: translation runs on your device.</li>
 <li><b>A link you paste</b>: Étale downloads the file at that address.</li>
 </ul>
 <p>These services receive the request and your device's internet address, as with any website, and handle it under their own policies.</p>
 <h2>What stays on your device</h2>
-<p>Book covers, your settings and, for folders opened read-only, your reading positions and shelves are kept in the app's or browser's storage on your device. So are copies of the books you open or choose to keep offline from your Google Drive folder, and a copy of that folder's Étale index, so the library opens without the internet. They do not leave your device, and you can remove them in Settings.</p>
+<p>Book covers, your settings and, for folders opened read-only, your reading positions and shelves are kept in the app's or browser's storage on your device. So are your notebooks until you choose a folder for them, copies of the books you open or choose to keep offline from your Google Drive folder, and a copy of that folder's Étale index, so the library opens without the internet. They do not leave your device, and you can remove the copies of books in Settings.</p>
+<p>Notebooks in your Google Drive folder are also kept as a copy in that storage, so they open and can be written in without the internet. Changes go only to your Google Drive. The copy is removed when you remove the folder from Étale, once everything in it has been sent.</p>
 <h2>Removing access and data</h2>
 <ul>
 <li>Remove a folder in Étale, or sign out of Google in Étale's settings.</li>
