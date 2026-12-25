@@ -17,12 +17,14 @@ code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px}</s
 <body><main>
 <header><span class="mark" aria-hidden="true">É</span><h1>Étale: privacy policy</h1></header>
 <nav aria-label="Pages"><a href="./">About</a> <a href="privacy.html" aria-current="page">Privacy policy</a> <a href="terms.html">Terms</a></nav>
-<p class="muted">Last updated 23 December 2026.</p>
+<p class="muted">Last updated 25 December 2026.</p>
 <p>Étale is a personal library and reader. It has no server, no account of its own, no analytics and no advertising. This page explains what it reads, what it stores and what it sends.</p>
 <h2>Google user data</h2>
-<p>When you connect Google Drive, Étale asks Google for the permission called <code>drive</code> (see, edit and create your Google Drive files), so that it can find books you put into its folder yourself. Étale uses it only on the folders you add to Étale and the files inside them, and on files you choose in Google's file picker; it does not look at the rest of your Drive. You can switch Étale to the narrower permission <code>drive.file</code> in its settings; Étale then uses only:</p>
+<p>When you connect Google Drive, Étale asks Google for one permission, <code>drive.file</code>. With it, Étale can see and change only:</p>
 <ul><li>files and folders you choose in Google's file picker, and</li><li>files and folders Étale creates in your Drive.</li></ul>
-<p>Étale uses this access to:</p>
+<p>It cannot see anything else in your Drive. When you press "Check drop folder", Google's own file picker opens, and the books you choose there become files Étale can open.</p>
+<p>One choice widens this: "See every book I put in Étale's folder". It is off unless you turn it on, or unless you signed in on that device with Étale 1.0 or older, which asked for it. It asks Google for the permission <code>drive</code> (see, edit, create and delete your Google Drive files), so that books you put into Étale's folder yourself are found without choosing them. Étale then still looks only inside the folders you add to it and at files you choose, not at the rest of your Drive. You can turn it off in Settings.</p>
+<p>Étale uses its access to:</p>
 <ul>
 <li>list the files in the folder you chose (and the folders inside it, such as <code>Books</code>) and show them as your library;</li>
 <li>read books when you open them, and read parts of them to show covers and to sort them into subjects;</li>
