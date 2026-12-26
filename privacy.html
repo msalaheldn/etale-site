@@ -17,7 +17,7 @@ code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px}</s
 <body><main>
 <header><span class="mark" aria-hidden="true">É</span><h1>Étale: privacy policy</h1></header>
 <nav aria-label="Pages"><a href="./">About</a> <a href="download.html">Download</a> <a href="privacy.html" aria-current="page">Privacy policy</a> <a href="terms.html">Terms</a></nav>
-<p class="muted">Last updated 25 December 2026.</p>
+<p class="muted">Last updated 26 December 2026.</p>
 <p>Étale is a personal library and reader. It has no server, no account of its own, no analytics and no advertising. This page explains what it reads, what it stores and what it sends.</p>
 <h2>Google user data</h2>
 <p>When you connect Google Drive, Étale asks Google for one permission, <code>drive.file</code>. With it, Étale can see and change only:</p>
@@ -36,6 +36,13 @@ code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px}</s
 </ul>
 <p>Étale does not send your Google data, or anything about it, to the developer or to anyone else. It does not sell it, use it for advertising, or use it to train any model. Data moves only between your device and Google. Étale keeps your Google sign-in on your device (in the app's storage, or in your browser); you can remove it with "Sign out" in Étale's settings.</p>
 <p>Étale's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>OneDrive and Dropbox</h2>
+<p>You can keep a library in OneDrive or Dropbox too. Étale does the same there as in Google Drive: it lists, reads and saves your books, notebooks and its index.</p>
+<ul>
+<li><b>OneDrive</b>: Microsoft is asked for the permission <code>Files.ReadWrite</code>, which covers all your files. Étale uses only the folder <code>Étale</code>, which it makes at the top of your OneDrive, and does not look at anything else.</li>
+<li><b>Dropbox</b>: Étale gets one folder of its own under <code>Apps</code>. Dropbox does not let it see anything else.</li>
+</ul>
+<p>When more than one of your clouds is connected (Google Drive, OneDrive, Dropbox), Étale saves in each a list of the books in all of them: titles, authors, formats and places. Data moves only between your device and the services you connect. The sign-in is kept on your device; "Disconnect" removes it.</p>
 <h2>Other services Étale contacts</h2>
 <p>Only for features you use, and only with what each needs:</p>
 <ul>
@@ -56,6 +63,7 @@ code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px}</s
 <ul>
 <li>Remove a folder in Étale, or sign out of Google in Étale's settings.</li>
 <li>Remove Étale's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>For OneDrive and Dropbox: press Disconnect in Étale, or remove Étale at <a href="https://account.live.com/consent/Manage">Microsoft</a> or <a href="https://www.dropbox.com/account/connected_apps">Dropbox</a>.</li>
 <li>The files Étale created in your Drive are ordinary files: you can delete them like any other.</li>
 </ul>
 <h2>Contact</h2>
